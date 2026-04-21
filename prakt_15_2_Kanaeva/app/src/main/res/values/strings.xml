@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">prakt_15_2_Kanaeva</string>
+    <string name="hello">Привет!</string>
+    <string name="enjoy">Наслаждайся отборочными</string>
+    <string name="enjoy1">Будь внимателен</string>
+    <string name="enjoy2">Делай хорошо</string>
+    <string name="vhod">Войти в аккаунт</string>
+    <string name="vhod1">Нет аккаунта? Зарегистрируйтесь!</string>
+    <string name="sign">Sign in</string>
+    <string name="email">Email</string>
+</resources>
